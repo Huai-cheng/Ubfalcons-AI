@@ -1,0 +1,37 @@
+# Vendor repositories for the eufs_sim2 simulator (public GitLab).
+# Import:  ./scripts/dev.sh import     (runs `vcs import` inside the dev container)
+# Exact commits used are written to eufs.lock.repos by the import step.
+# Default branches and latest commits checked 2 Dec 2026 via the GitLab API.
+repositories:
+  eufs_sim2:
+    type: git
+    url: https://gitlab.com/eufs/public/eufs_sim2.git
+    version: master
+  eufs_msgs:
+    type: git
+    url: https://gitlab.com/eufs/public/eufs_msgs.git
+    version: master
+  eufs-gmock-matchers:
+    type: git
+    url: https://gitlab.com/eufs/public/eufs-gmock-matchers.git
+    version: master
+  eufs-logger:
+    type: git
+    url: https://gitlab.com/eufs/public/eufs-logger.git
+    version: master
+  state_lib:
+    type: git
+    url: https://gitlab.com/eufs/public/state_lib.git
+    version: master
+  map_lib:
+    type: git
+    url: https://gitlab.com/eufs/public/map_lib.git
+    version: master
+  vehicle_models:
+    type: git
+    url: https://gitlab.com/eufs/public/vehicle_models.git
+    version: master
+  pybind11_conversions:
+    type: git
+    url: https://gitlab.com/eufs/public/pybind11_conversions.git
+    version: master   # NOT the default branch: "1-create-a-package" is an empty template (2 Dec 2026)

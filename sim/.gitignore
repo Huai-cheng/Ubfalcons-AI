@@ -1,0 +1,16 @@
+# colcon output
+build/
+install/
+log/
+# vendor sources (re-create with: ./scripts/dev.sh import)
+src/vendor/
+# tool caches
+.hypothesis/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+# run outputs
+runs/
+# eufs runtime folder (EUFS_MASTER): logs, data/current/setup.json
+eufs_master/
