@@ -72,8 +72,8 @@ Barebones kinematic model = **separate test tool** (Week 1 Task 1), not in the l
 | T4 Normal run + failure run | N4, N6 | Same track/start/seed; one input removed for known period; stop reason logged |
 
 ## 4. Build steps for the loop (N4 → N7)
-| # | Step | Automated check | Human check |
-|---|---|---|---|
+| # | Step | Automated check | Human check | Status |
+|---|---|---|---|---|
 | 1 | eufs_sim2 built in Humble container (public clone steps) | `doctor`: image builds; `ros2 pkg list` has `eufs_sim2` | Foxglove shows car + cones | ✅ 2 Dec (9 pkgs, by hand)
 | 2 | Record raw output 60 s | Script lists topics, types, rates → `docs/progress/eufs_topics.md` | Review table | ✅ 2 Dec (topics in explainer §9; → interfaces.md)
 | 3 | Drive from ROS (fixed `/cmd`) | Test: odom x increases > 1 m in 5 s | Car moves in Foxglove | ✅ 2 Dec (manual, not yet an automated test)
